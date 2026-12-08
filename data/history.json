@@ -4,22 +4,6 @@
       "name": "OpenRouter",
       "type": "官转",
       "status": "在线",
-      "delay_ms": 54,
-      "error": null,
-      "time": "2026-12-06T21:16:47.843985+08:00"
-    },
-    {
-      "name": "OpenRouter",
-      "type": "官转",
-      "status": "在线",
-      "delay_ms": 59,
-      "error": null,
-      "time": "2026-12-07T05:19:14.531277+08:00"
-    },
-    {
-      "name": "OpenRouter",
-      "type": "官转",
-      "status": "在线",
       "delay_ms": 105,
       "error": null,
       "time": "2026-12-07T10:39:01.061682+08:00"
@@ -31,25 +15,17 @@
       "delay_ms": 61,
       "error": null,
       "time": "2026-12-07T20:02:58.540718+08:00"
+    },
+    {
+      "name": "OpenRouter",
+      "type": "官转",
+      "status": "在线",
+      "delay_ms": 61,
+      "error": null,
+      "time": "2026-12-08T09:49:33.577187+08:00"
     }
   ],
   "YesCode": [
-    {
-      "name": "YesCode",
-      "type": "官转",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-06T21:16:47.978989+08:00"
-    },
-    {
-      "name": "YesCode",
-      "type": "官转",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-07T05:19:14.595284+08:00"
-    },
     {
       "name": "YesCode",
       "type": "官转",
@@ -65,25 +41,17 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-07T20:02:58.564469+08:00"
+    },
+    {
+      "name": "YesCode",
+      "type": "官转",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-08T09:49:33.660606+08:00"
     }
   ],
   "oaipro": [
-    {
-      "name": "oaipro",
-      "type": "官转",
-      "status": "异常(401)",
-      "delay_ms": 295,
-      "error": "HTTP 401",
-      "time": "2026-12-06T21:16:48.275342+08:00"
-    },
-    {
-      "name": "oaipro",
-      "type": "官转",
-      "status": "异常(401)",
-      "delay_ms": 209,
-      "error": "HTTP 401",
-      "time": "2026-12-07T05:19:14.805184+08:00"
-    },
     {
       "name": "oaipro",
       "type": "官转",
@@ -99,25 +67,17 @@
       "delay_ms": 99,
       "error": "HTTP 401",
       "time": "2026-12-07T20:02:58.664828+08:00"
+    },
+    {
+      "name": "oaipro",
+      "type": "官转",
+      "status": "异常(401)",
+      "delay_ms": 308,
+      "error": "HTTP 401",
+      "time": "2026-12-08T09:49:33.969120+08:00"
     }
   ],
   "Duck Code": [
-    {
-      "name": "Duck Code",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-06T21:16:48.465775+08:00"
-    },
-    {
-      "name": "Duck Code",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-07T05:19:15.020450+08:00"
-    },
     {
       "name": "Duck Code",
       "type": "混合",
@@ -133,25 +93,17 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-07T20:02:58.884733+08:00"
+    },
+    {
+      "name": "Duck Code",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-08T09:49:34.195870+08:00"
     }
   ],
   "PackyCode": [
-    {
-      "name": "PackyCode",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-06T21:16:48.505053+08:00"
-    },
-    {
-      "name": "PackyCode",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-07T05:19:15.059562+08:00"
-    },
     {
       "name": "PackyCode",
       "type": "混合",
@@ -167,25 +119,17 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-07T20:02:58.927881+08:00"
+    },
+    {
+      "name": "PackyCode",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-08T09:49:34.237698+08:00"
     }
   ],
   "Privnode": [
-    {
-      "name": "Privnode",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-06T21:16:48.553892+08:00"
-    },
-    {
-      "name": "Privnode",
-      "type": "混合",
-      "status": "不可达",
-      "delay_ms": null,
-      "error": "连接失败",
-      "time": "2026-12-07T05:19:15.107856+08:00"
-    },
     {
       "name": "Privnode",
       "type": "混合",
@@ -201,25 +145,17 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-07T20:02:59.014862+08:00"
+    },
+    {
+      "name": "Privnode",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-08T09:49:34.282230+08:00"
     }
   ],
   "Cubence": [
-    {
-      "name": "Cubence",
-      "type": "官转",
-      "status": "异常(401)",
-      "delay_ms": 145,
-      "error": "HTTP 401",
-      "time": "2026-12-06T21:16:48.420964+08:00"
-    },
-    {
-      "name": "Cubence",
-      "type": "官转",
-      "status": "异常(401)",
-      "delay_ms": 127,
-      "error": "HTTP 401",
-      "time": "2026-12-07T05:19:14.932571+08:00"
-    },
     {
       "name": "Cubence",
       "type": "官转",
@@ -235,6 +171,14 @@
       "delay_ms": 120,
       "error": "HTTP 401",
       "time": "2026-12-07T20:02:58.785716+08:00"
+    },
+    {
+      "name": "Cubence",
+      "type": "官转",
+      "status": "异常(401)",
+      "delay_ms": 150,
+      "error": "HTTP 401",
+      "time": "2026-12-08T09:49:34.120055+08:00"
     }
   ]
 }
