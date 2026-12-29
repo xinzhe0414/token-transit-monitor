@@ -23,6 +23,14 @@
       "delay_ms": 75,
       "error": null,
       "time": "2026-12-29T19:47:37.915075+08:00"
+    },
+    {
+      "name": "OpenRouter",
+      "type": "官转",
+      "status": "在线",
+      "delay_ms": 90,
+      "error": null,
+      "time": "2026-12-30T03:12:23.299928+08:00"
     }
   ],
   "YesCode": [
@@ -49,6 +57,14 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-29T19:47:37.970933+08:00"
+    },
+    {
+      "name": "YesCode",
+      "type": "官转",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-30T03:12:23.402638+08:00"
     }
   ],
   "oaipro": [
@@ -75,6 +91,14 @@
       "delay_ms": 324,
       "error": "HTTP 401",
       "time": "2026-12-29T19:47:38.295626+08:00"
+    },
+    {
+      "name": "oaipro",
+      "type": "官转",
+      "status": "异常(401)",
+      "delay_ms": 347,
+      "error": "HTTP 401",
+      "time": "2026-12-30T03:12:23.751147+08:00"
     }
   ],
   "Duck Code": [
@@ -101,6 +125,14 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-29T19:47:38.520263+08:00"
+    },
+    {
+      "name": "Duck Code",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-30T03:12:24.044128+08:00"
     }
   ],
   "PackyCode": [
@@ -127,6 +159,14 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-29T19:47:38.576988+08:00"
+    },
+    {
+      "name": "PackyCode",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-30T03:12:24.137318+08:00"
     }
   ],
   "Privnode": [
@@ -153,6 +193,14 @@
       "delay_ms": null,
       "error": "连接失败",
       "time": "2026-12-29T19:47:38.634999+08:00"
+    },
+    {
+      "name": "Privnode",
+      "type": "混合",
+      "status": "不可达",
+      "delay_ms": null,
+      "error": "连接失败",
+      "time": "2026-12-30T03:12:24.224571+08:00"
     }
   ],
   "Cubence": [
@@ -179,6 +227,14 @@
       "delay_ms": 141,
       "error": "HTTP 401",
       "time": "2026-12-29T19:47:38.437603+08:00"
+    },
+    {
+      "name": "Cubence",
+      "type": "官转",
+      "status": "异常(401)",
+      "delay_ms": 225,
+      "error": "HTTP 401",
+      "time": "2026-12-30T03:12:23.977124+08:00"
     }
   ]
 }
